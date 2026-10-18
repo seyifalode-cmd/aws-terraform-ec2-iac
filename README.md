@@ -1,4 +1,8 @@
-**aws-terraform-ec2-iac** — Infrastructure-as-Code pipeline that provisions a fully networked AWS EC2 Java build server using Terraform modules and Ansible configuration management.
+# AWS Terraform EC2 Infrastructure as Code
+
+Oluwaseyi Michael Falode | Cloud & DevOps Engineering | Toronto, ON
+
+Infrastructure-as-Code pipeline that provisions a fully networked AWS EC2 Java build server using Terraform modules and Ansible configuration management.
 
 ---
 
